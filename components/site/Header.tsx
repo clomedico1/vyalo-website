@@ -78,9 +78,9 @@ export function Header({
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white">
         {nav.skip}
       </a>
-      <div className="mx-auto flex h-[68px] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+      <div className="mx-auto flex h-[96px] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <a href={home} className="shrink-0" aria-label="Vyalo">
-          <Logo size={27} />
+          <Logo size={64} />
         </a>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">

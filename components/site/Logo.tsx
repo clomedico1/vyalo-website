@@ -16,7 +16,7 @@ export function Logo({
 }) {
   return (
     <span
-      className={`inline-flex flex-col items-start leading-none select-none ${className}`}
+      className={`inline-flex flex-col items-center leading-none select-none ${className}`}
       style={{ fontSize: size }}
       aria-label="Vyalo, Trusted Local Intelligence"
       role="img"
@@ -36,7 +36,7 @@ export function Logo({
         <span
           aria-hidden
           className={`font-sans font-light whitespace-nowrap ${tone === "dark" ? "text-muted" : "text-white/60"}`}
-          style={{ fontSize: "0.3em", letterSpacing: "0.03em", lineHeight: 1, marginTop: "0.45em", paddingLeft: "0.06em" }}
+          style={{ fontSize: "0.17em", letterSpacing: "0.02em", lineHeight: 1, marginTop: "0.85em" }}
         >
           Trusted Local Intelligence
         </span>
