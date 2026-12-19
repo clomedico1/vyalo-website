@@ -28,7 +28,7 @@ type Msg =
       subtitle: string;
       meta?: string;
       action?: string;
-      art?: "sea" | "courtyard" | "boat";
+      art?: "sea" | "courtyard" | "boat" | "waterpark";
       time: string;
       read: boolean;
     }
@@ -285,7 +285,41 @@ function TextBubble({ msg, tail }: { msg: Extract<Msg, { type: "text" }>; tail: 
   );
 }
 
-function CardArt({ art }: { art?: "sea" | "courtyard" | "boat" }) {
+function CardArt({ art }: { art?: "sea" | "courtyard" | "boat" | "waterpark" }) {
+  if (art === "waterpark")
+    return (
+      <svg viewBox="0 0 240 110" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden>
+        <defs>
+          <linearGradient id="aw-sky" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stopColor="#7CC8F2" />
+            <stop offset="1" stopColor="#CDEBFA" />
+          </linearGradient>
+          <linearGradient id="aw-pool" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stopColor="#3FC4D9" />
+            <stop offset="1" stopColor="#1C93B8" />
+          </linearGradient>
+        </defs>
+        <rect width="240" height="110" fill="url(#aw-sky)" />
+        <circle cx="206" cy="22" r="11" fill="#FFE27A" />
+        <path d="M0 62 Q40 44 80 56 T170 50 T240 54 V110 H0z" fill="#8CCB6E" />
+        <g fill="none" strokeLinecap="round">
+          <path d="M150 16 C150 40 112 36 116 58 C120 78 84 70 80 84" stroke="#F2994A" strokeWidth="9" />
+          <path d="M150 16 C150 40 112 36 116 58 C120 78 84 70 80 84" stroke="#FFC57A" strokeWidth="3" />
+          <path d="M186 30 C176 52 200 60 188 80" stroke="#E5484D" strokeWidth="8" />
+          <path d="M186 30 C176 52 200 60 188 80" stroke="#FF8A8F" strokeWidth="2.5" />
+        </g>
+        <rect x="144" y="12" width="14" height="8" rx="2" fill="#F7F2E8" />
+        <path d="M150 20 V70 M182 26 V72" stroke="#E9E1D2" strokeWidth="3" />
+        <rect y="80" width="240" height="30" fill="url(#aw-pool)" />
+        <g stroke="#E8FBFF" strokeOpacity="0.8" strokeWidth="1.5" fill="none" strokeLinecap="round">
+          <path d="M10 90 q8 -5 16 0 t16 0 t16 0" />
+          <path d="M120 96 q8 -5 16 0 t16 0 t16 0" />
+          <path d="M60 103 q8 -5 16 0 t16 0" />
+        </g>
+        <circle cx="84" cy="88" r="5" fill="#FFD166" stroke="#fff" strokeWidth="1.5" />
+        <circle cx="200" cy="92" r="4.5" fill="#FF7EB6" stroke="#fff" strokeWidth="1.5" />
+      </svg>
+    );
   if (art === "courtyard")
     return (
       <svg viewBox="0 0 240 110" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden>
@@ -403,6 +437,24 @@ function CardBubble({ msg, tail }: { msg: Extract<Msg, { type: "card" }>; tail: 
                 {msg.meta}
               </div>
               <div style={{ fontSize: 10.8, color: "#8696A0", marginTop: 5 }}>book.vyalo.it</div>
+            </div>
+          </div>
+        )}
+
+        {msg.kind === "website" && (
+          <div style={{ borderRadius: 7, overflow: "hidden", background: "#F5F6F6" }}>
+            <div style={{ height: 84, position: "relative" }}>
+              <CardArt art={msg.art} />
+            </div>
+            <div style={{ padding: "7px 9px 8px" }}>
+              <div style={{ fontSize: 13.2, fontWeight: 650, color: "#111B21" }}>{msg.title}</div>
+              <div style={{ fontSize: 11.8, color: "#54656F", marginTop: 1 }}>{msg.subtitle}</div>
+              <div style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 10.8, color: "#8696A0", marginTop: 5 }}>
+                <svg width="11" height="11" viewBox="0 0 24 24" aria-hidden>
+                  <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" stroke="#8696A0" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+                </svg>
+                {msg.meta}
+              </div>
             </div>
           </div>
         )}
@@ -1378,13 +1430,17 @@ export default function PhoneDemo({ language }: { language: Lang }) {
               type="button"
               onClick={() => choose(i)}
               aria-pressed={active}
+              aria-label={s.tab}
+              title={s.tab}
               style={{
                 position: "relative",
                 overflow: "hidden",
                 display: "inline-flex",
                 alignItems: "center",
                 gap: 5,
-                padding: "7px 10px",
+                padding: active ? "7px 13px 7px 11px" : "7px 9px",
+                minWidth: 34,
+                justifyContent: "center",
                 borderRadius: 999,
                 border: "none",
                 cursor: "pointer",
@@ -1414,7 +1470,16 @@ export default function PhoneDemo({ language }: { language: Lang }) {
                 />
               )}
               <span aria-hidden>{s.icon}</span>
-              {s.tab}
+              {active && (
+                <motion.span
+                  key={s.id}
+                  initial={{ opacity: 0, x: -4 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.25 }}
+                >
+                  {s.tab}
+                </motion.span>
+              )}
             </button>
           );
         })}

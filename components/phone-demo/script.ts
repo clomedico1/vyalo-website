@@ -9,7 +9,7 @@
 
 export type Lang = "en" | "it";
 
-export type CardKind = "partner" | "location" | "payment";
+export type CardKind = "partner" | "location" | "payment" | "website";
 
 export type Step =
   | { t: "me"; text: string; after?: number }
@@ -22,7 +22,7 @@ export type Step =
       subtitle: string;
       meta?: string;
       action?: string;
-      art?: "sea" | "courtyard" | "boat";
+      art?: "sea" | "courtyard" | "boat" | "waterpark";
       after?: number;
     }
   | { t: "skip"; label: string }
@@ -228,6 +228,64 @@ const EN: Scene[] = [
     ),
   },
   {
+    id: "family",
+    icon: "🌊",
+    tab: "Family",
+    start: "09:05",
+    phoneLang: "en",
+    steps: [
+      { t: "me", text: "Hi! We have two kids, aged 10 and 12. What activities are there for them?" },
+      {
+        t: "bot",
+        think: 2100,
+        text:
+          "Great ages for a fun day! 💦 My top pick is *Acqua Verde Cefalù*, a big outdoor waterpark just outside town:\n\n" +
+          "🌊 A wave pool and the 98-metre *Canyon River* slide\n" +
+          "🎢 The *Adrenaline Zone* (Inverter, Vortex, Space Bowl), perfect for brave 10- and 12-year-olds\n" +
+          "☀️ Sunbeds, food and lifeguards everywhere, so parents can relax too\n\n" +
+          "Open every day in summer, 9:30–18:30.",
+        after: 500,
+      },
+      {
+        t: "card",
+        from: "bot",
+        kind: "partner",
+        art: "waterpark",
+        title: "Acqua Verde Cefalù",
+        subtitle: "Waterpark · Costa Verde",
+        meta: "✓ Vyalo verified partner",
+        after: 900,
+      },
+      { t: "insight", icon: "🧒", text: "Answers for your family, not a generic list" },
+      {
+        t: "bot",
+        think: 1200,
+        text:
+          "🚌 No car needed: the *Sommatinese* shuttle runs between Cefalù and the park, from the stop by the train station (Via Aldo Moro).\n\n" +
+          "It runs twice a day: in the *morning* to the park, and in the *late afternoon* back to Cefalù.",
+      },
+      { t: "insight", icon: "🚌", text: "Even how to get there" },
+      { t: "me", text: "Perfect, the kids will love it! We'd like to go 🙌" },
+      {
+        t: "bot",
+        text:
+          "Wonderful, have a splash! 🎉 You can buy your entrance tickets on the official Acqua Verde website 👇\n\n" +
+          "Tip: bring swimwear, towels, sunscreen and water shoes. A locker is handy for phones and wallets. 🔒",
+        after: 500,
+      },
+      {
+        t: "card",
+        from: "bot",
+        kind: "website",
+        art: "waterpark",
+        title: "Acqua Verde Cefalù",
+        subtitle: "Official website · Entrance tickets",
+        meta: "acquaverdecefalu.it",
+      },
+      { t: "insight", icon: "✨", text: "A whole family day, sorted in one chat" },
+    ],
+  },
+  {
     id: "airport",
     icon: "✈️",
     tab: "Airport",
@@ -396,6 +454,64 @@ const IT: Scene[] = [
     steps: BOAT_IN_ENGLISH.steps.map((s) =>
       s.t === "insight" ? { ...s, text: "Scrive in inglese? Vyalo risponde in inglese." } : s
     ),
+  },
+  {
+    id: "family",
+    icon: "🌊",
+    tab: "Famiglia",
+    start: "09:05",
+    phoneLang: "it",
+    steps: [
+      { t: "me", text: "Ciao! Abbiamo due bambini di 10 e 12 anni. Che attività ci sono per loro?" },
+      {
+        t: "bot",
+        think: 2100,
+        text:
+          "Età perfette per divertirsi! 💦 Il mio consiglio è *Acqua Verde Cefalù*, un grande parco acquatico all'aperto appena fuori città:\n\n" +
+          "🌊 Una piscina a onde e lo scivolo *Canyon River* di 98 metri\n" +
+          "🎢 L'*Adrenaline Zone* (Inverter, Vortex, Space Bowl), perfetta per ragazzi coraggiosi di 10 e 12 anni\n" +
+          "☀️ Lettini, cibo e bagnini ovunque, così anche i genitori si rilassano\n\n" +
+          "Aperto tutti i giorni in estate, 9:30–18:30.",
+        after: 500,
+      },
+      {
+        t: "card",
+        from: "bot",
+        kind: "partner",
+        art: "waterpark",
+        title: "Acqua Verde Cefalù",
+        subtitle: "Parco acquatico · Costa Verde",
+        meta: "✓ Partner verificato Vyalo",
+        after: 900,
+      },
+      { t: "insight", icon: "🧒", text: "Risposte pensate per la tua famiglia, non una lista qualsiasi" },
+      {
+        t: "bot",
+        think: 1200,
+        text:
+          "🚌 Niente auto? Nessun problema: la navetta *Sommatinese* collega Cefalù al parco, dalla fermata vicino alla stazione (Via Aldo Moro).\n\n" +
+          "Fa due corse al giorno: la *mattina* verso il parco e il *tardo pomeriggio* per tornare a Cefalù.",
+      },
+      { t: "insight", icon: "🚌", text: "Anche come arrivarci" },
+      { t: "me", text: "Perfetto, i ragazzi saranno felicissimi! Ci andiamo 🙌" },
+      {
+        t: "bot",
+        text:
+          "Fantastico, buon divertimento! 🎉 I biglietti d'ingresso si comprano sul sito ufficiale di Acqua Verde 👇\n\n" +
+          "Consiglio: costume, asciugamani, crema solare e scarpette da acqua. Un armadietto è comodo per telefoni e portafogli. 🔒",
+        after: 500,
+      },
+      {
+        t: "card",
+        from: "bot",
+        kind: "website",
+        art: "waterpark",
+        title: "Acqua Verde Cefalù",
+        subtitle: "Sito ufficiale · Biglietti d'ingresso",
+        meta: "acquaverdecefalu.it",
+      },
+      { t: "insight", icon: "✨", text: "Una giornata in famiglia, organizzata in un'unica chat" },
+    ],
   },
   {
     id: "airport",
