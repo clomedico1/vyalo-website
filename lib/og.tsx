@@ -50,7 +50,7 @@ export async function renderOg(lang: Lang) {
               vyalo
               <div style={{ width: 16, height: 16, borderRadius: 16, background: "#2fa35a", marginLeft: 4, marginBottom: 8, display: "flex" }} />
             </div>
-            <div style={{ fontSize: 20, letterSpacing: 10, color: "#5b6761", marginTop: 14, display: "flex" }}>CEFALÙ</div>
+            <div style={{ fontSize: 18, letterSpacing: 5, color: "#5b6761", marginTop: 14, display: "flex" }}>DESTINATION INTELLIGENCE</div>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 22, color: "#15703a", background: "white", border: "1px solid rgba(47,163,90,0.25)", borderRadius: 999, padding: "10px 22px" }}>
             <div style={{ width: 12, height: 12, borderRadius: 12, background: "#2fa35a", display: "flex" }} />

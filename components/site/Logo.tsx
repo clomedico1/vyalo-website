@@ -1,6 +1,7 @@
 // The Vyalo logo (owner, 19 Dec 2026): lowercase "vyalo" in a heavy grotesk
-// with a green dot, "CEFALÙ" in spaced capitals beneath. Set in type so it is
-// sharp at every size.
+// with a green dot, the tagline "DESTINATION INTELLIGENCE" in spaced capitals
+// beneath (owner, 20 Dec 2026, replacing "CEFALÙ"). Set in type so it is sharp
+// at every size.
 
 export function Logo({
   className = "",
@@ -17,7 +18,7 @@ export function Logo({
     <span
       className={`inline-flex flex-col items-start leading-none select-none ${className}`}
       style={{ fontSize: size }}
-      aria-label="Vyalo Cefalù"
+      aria-label="Vyalo, Destination Intelligence"
       role="img"
     >
       <span
@@ -35,9 +36,11 @@ export function Logo({
         <span
           aria-hidden
           className={`font-sans font-semibold ${tone === "dark" ? "text-muted" : "text-white/60"}`}
-          style={{ fontSize: "0.27em", letterSpacing: "0.5em", marginTop: "0.42em", paddingLeft: "0.08em" }}
+          style={{ fontSize: "0.25em", letterSpacing: "0.22em", lineHeight: 1.35, marginTop: "0.5em", paddingLeft: "0.08em" }}
         >
-          CEFALÙ
+          DESTINATION
+          <br />
+          INTELLIGENCE
         </span>
       )}
     </span>
