@@ -262,7 +262,7 @@ const EN: Scene[] = [
         think: 1200,
         text:
           "🚌 No car needed: the *Sommatinese* shuttle runs between Cefalù and the park, from the stop by the train station (Via Aldo Moro).\n\n" +
-          "It runs twice a day: in the *morning* to the park, and in the *late afternoon* back to Cefalù.",
+          "It runs twice a day:\n🕤 *9:30* from Cefalù to the park\n🕠 *17:30* from the park back to Cefalù",
       },
       { t: "insight", icon: "🚌", text: "Even how to get there" },
       { t: "me", text: "Perfect, the kids will love it! We'd like to go 🙌" },
@@ -490,7 +490,7 @@ const IT: Scene[] = [
         think: 1200,
         text:
           "🚌 Niente auto? Nessun problema: la navetta *Sommatinese* collega Cefalù al parco, dalla fermata vicino alla stazione (Via Aldo Moro).\n\n" +
-          "Fa due corse al giorno: la *mattina* verso il parco e il *tardo pomeriggio* per tornare a Cefalù.",
+          "Fa due corse al giorno:\n🕤 *9:30* da Cefalù al parco\n🕠 *17:30* dal parco a Cefalù",
       },
       { t: "insight", icon: "🚌", text: "Anche come arrivarci" },
       { t: "me", text: "Perfetto, i ragazzi saranno felicissimi! Ci andiamo 🙌" },
