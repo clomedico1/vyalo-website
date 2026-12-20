@@ -91,24 +91,6 @@ function keyFor(ch: string): string | null {
   return null;
 }
 
-/** The final transcript of a scene, for reduced motion. */
-function staticTranscript(scene: Scene): { msgs: Msg[]; clock: string; insight: Insight } {
-  let id = 1;
-  let clock = scene.start;
-  let insight: Insight = null;
-  const msgs: Msg[] = [];
-  for (const s of scene.steps) {
-    if (s.t === "me" || s.t === "bot")
-      msgs.push({ id: id++, type: "text", from: s.t, text: s.text, time: clock, read: true });
-    else if (s.t === "card") msgs.push({ id: id++, type: "card", ...s, time: clock, read: true });
-    else if (s.t === "skip") {
-      msgs.push({ id: id++, type: "skip", label: s.label });
-      clock = addMinutes(clock, minutesIn(s.label));
-    } else if (s.t === "insight") insight = { icon: s.icon, text: s.text, key: id++ };
-  }
-  return { msgs, clock, insight };
-}
-
 // ─────────────────────────────────────────────────────────────────────────
 // Brand mark: the new "vyalo." logo, as vector type
 // ─────────────────────────────────────────────────────────────────────────
@@ -781,23 +763,14 @@ export default function PhoneDemo({ language }: { language: Lang }) {
     return () => ro.disconnect();
   }, []);
 
-  // Reduced motion: show the finished conversation, no animation.
-  useEffect(() => {
-    if (!reduced) return;
-    const t = staticTranscript(scene);
-    setMsgs(t.msgs);
-    setClock(t.clock);
-    setInsight(t.insight);
-    setTyping(false);
-    setKeyboard(false);
-    setComposer("");
-    setNotice(null);
-    setProgress(1);
-  }, [reduced, scene]);
+  // Owner (20 Dec 2026): the demo always plays, also on an iPhone with
+  // Reduce Motion on (it used to show the finished conversation there). Under
+  // Reduce Motion only the decorative motion goes: no tilt, glow pulse or
+  // smooth scrolling; the messages still appear one by one.
 
   // The player.
   useEffect(() => {
-    if (reduced || paused || !inView) return;
+    if (paused || !inView) return;
     const timers: number[] = [];
     let cancelled = false;
     const sleep = (ms: number) =>
@@ -910,7 +883,7 @@ export default function PhoneDemo({ language }: { language: Lang }) {
       timers.forEach((t) => window.clearTimeout(t));
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sceneIndex, runKey, paused, inView, reduced, language]);
+  }, [sceneIndex, runKey, paused, inView, language]);
 
   const choose = useCallback((i: number) => {
     setSceneIndex(i);
@@ -1484,7 +1457,7 @@ export default function PhoneDemo({ language }: { language: Lang }) {
             </button>
           );
         })}
-        {!reduced && (
+        {(
           <button
             type="button"
             onClick={() => setPaused((p) => !p)}

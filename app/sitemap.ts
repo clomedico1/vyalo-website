@@ -8,7 +8,7 @@ const PAGES = [
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-12-19");
+  const lastModified = new Date("2026-12-20");
   return PAGES.flatMap(({ path, priority }) =>
     (["en", "it"] as const).map((lang) => ({
       url: `${SITE_URL}${localePath(lang, path) === "/" ? "" : localePath(lang, path)}`,

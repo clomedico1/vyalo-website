@@ -54,7 +54,7 @@ export type IconName = "fork" | "boat" | "car" | "dome" | "sun" | "help" | "shie
 export const HOME: Record<Lang, HomeCopy> = {
   en: {
     meta: {
-      title: "Vyalo · Cefalù, one message away",
+      title: "Vyalo · Cefalù, one message away | Local guide on WhatsApp",
       description:
         "Vyalo is an AI technology platform for tourism and hospitality. Ask on WhatsApp, get verified local answers in your language and bookings confirmed by local businesses in Cefalù, Sicily.",
     },
@@ -250,7 +250,7 @@ export const HOME: Record<Lang, HomeCopy> = {
   },
   it: {
     meta: {
-      title: "Vyalo · Cefalù, a portata di messaggio",
+      title: "Vyalo · Cefalù, a portata di messaggio | Guida locale su WhatsApp",
       description:
         "Vyalo è una piattaforma tecnologica basata sull'intelligenza artificiale per il turismo e l'ospitalità. Chiedi su WhatsApp e ricevi risposte locali verificate nella tua lingua e prenotazioni confermate dalle attività di Cefalù.",
     },

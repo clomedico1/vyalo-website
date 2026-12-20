@@ -37,6 +37,10 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // SEO (owner, 20 Dec 2026): one address for Google. The bare domain
+      // forwards permanently to the canonical www host (SITE_URL); only the
+      // bare host matches, so www itself is never redirected (no loop).
+      { source: "/:path*", has: [{ type: "host", value: "vyalo.it" }], destination: "https://www.vyalo.it/:path*", permanent: true },
       // The old host sign-up page now lives in the hosts section (Italian site).
       { source: "/host", destination: "/it#hosts", permanent: false },
       { source: "/en", destination: "/", permanent: true },
