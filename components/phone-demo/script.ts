@@ -175,12 +175,12 @@ const EN: Scene[] = [
         after: 1800,
       },
       { t: "insight", icon: "💬", text: "Tap a number, or just say what you need" },
-      { t: "me", text: "Romantic dinner for 2 tonight? Great seafood and good wine 🍷" },
+      { t: "me", text: "A quiet, elegant dinner for 2 tonight in the old town? 🕯" },
       {
         t: "bot",
         think: 2100,
         text:
-          "Lovely! 🌙 For a romantic seafood dinner with a real wine focus, I'd go for:\n\n" +
+          "Lovely! 🕯 For a quiet, elegant dinner in the old town, I'd go for:\n\n" +
           "🍷 *La Galleria*\nIn the heart of the old town: creative Sicilian seafood, wine, art and culture under one roof.\n\n" +
           "Shall I ask them for a table for 2 tonight? What time suits you?",
         after: 600,
@@ -403,12 +403,12 @@ const IT: Scene[] = [
         after: 1800,
       },
       { t: "insight", icon: "💬", text: "Scegli un numero, o scrivi semplicemente cosa ti serve" },
-      { t: "me", text: "Cena romantica per 2 stasera? Ottimo pesce e buon vino 🍷" },
+      { t: "me", text: "Una cena tranquilla ed elegante per 2 stasera nel centro storico? 🕯" },
       {
         t: "bot",
         think: 2100,
         text:
-          "Ottima idea! 🌙 Per una cena romantica di pesce, con un vero occhio per il vino, ti consiglio:\n\n" +
+          "Ottima idea! 🕯 Per una cena tranquilla ed elegante nel centro storico, ti consiglio:\n\n" +
           "🍷 *La Galleria*\nNel cuore del centro storico: pesce siciliano creativo, vino, arte e cultura sotto lo stesso tetto.\n\n" +
           "Chiedo un tavolo per 2 stasera? A che ora preferisci?",
         after: 600,
