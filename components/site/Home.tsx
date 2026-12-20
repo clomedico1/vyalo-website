@@ -29,7 +29,6 @@ export function Home({ lang }: { lang: Lang }) {
         logo: `${SITE_URL}/icon.svg`,
         email: SUPPORT_EMAIL,
         slogan: "Trusted Local Intelligence",
-        founder: { "@type": "Person", name: "Cosimo Lomedico" },
         description: official.description.join(" "),
         areaServed: { "@type": "City", name: "Cefalù", containedInPlace: { "@type": "AdministrativeArea", name: "Sicily" } },
       },

@@ -23,7 +23,7 @@ export const PRIVACY: Record<Lang, LegalDoc> = {
       {
         h: "Who is responsible",
         p: [
-          "Data controller: Cosimo Lomedico, founder of Vyalo (the company is being formed; this notice will be updated with its details).",
+          "Data controller: Vyalo (the company is being formed; this notice will be updated with its details).",
           "Contact for any privacy question: hello@vyalo.it.",
         ],
       },
@@ -74,7 +74,7 @@ export const PRIVACY: Record<Lang, LegalDoc> = {
       {
         h: "Titolare del trattamento",
         p: [
-          "Titolare del trattamento: Cosimo Lomedico, fondatore di Vyalo (la società è in fase di costituzione; questa informativa sarà aggiornata con i suoi dati).",
+          "Titolare del trattamento: Vyalo (la società è in fase di costituzione; questa informativa sarà aggiornata con i suoi dati).",
           "Per qualsiasi domanda sulla privacy: hello@vyalo.it.",
         ],
       },
