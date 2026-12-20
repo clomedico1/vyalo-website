@@ -1,6 +1,7 @@
 // The Vyalo logo (owner, 19 Dec 2026): lowercase "vyalo" in a heavy grotesk
 // with a green dot, the tagline "Trusted Local Intelligence" on one line beneath
-// in a smaller, thinner font (owner, 20 Dec 2026, replacing "CEFALÙ"). Set in
+// in a smaller, thinner font (owner, 20 Dec 2026, replacing "CEFALÙ"); one
+// step bolder, same colour (owner, 20 Dec 2026, later). Set in
 // type so it is sharp at every size.
 
 export function Logo({
@@ -35,7 +36,7 @@ export function Logo({
       {place && (
         <span
           aria-hidden
-          className={`font-sans font-light whitespace-nowrap ${tone === "dark" ? "text-muted" : "text-white/60"}`}
+          className={`font-sans font-normal whitespace-nowrap ${tone === "dark" ? "text-muted" : "text-white/60"}`}
           style={{ fontSize: "0.17em", letterSpacing: "0.02em", lineHeight: 1, marginTop: "0.85em" }}
         >
           Trusted Local Intelligence

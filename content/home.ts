@@ -4,6 +4,9 @@ import type { Lang } from "../lib/site";
 // - Visitors: simple, friendly words.
 // - Hosts, partners, About: the owner-approved official wording, word for word
 //   (VYALO_OFFICIAL_DESCRIPTION_20261215). Sentences may be cut, never rewritten.
+//   Owner, 20 Dec 2026: mission gains the "trusted local intelligence" paragraph,
+//   the founder line is rewritten (20+ years, North America, restaurant ownership;
+//   no employer name) and "Where we are today" becomes "What's next".
 // Never "concierge service" as the label; no user/revenue numbers; nothing
 // planned described as live.
 
@@ -17,13 +20,13 @@ export const OFFICIAL = {
     ],
     mission: [
       "Vyalo also has a mission: to raise the culture of customer service in tourism by bringing international hospitality standards to every operator, however small.",
+      "As a trusted local intelligence service, Vyalo also does the filtering for its visitors: it brings forward verified, dependable businesses and clear, current information, and leaves behind the uncertain choices and the noise of online searches, so visitors can spend their limited time enjoying the very best of the destination.",
       "Immediate answers at any hour, in the visitor's language, with timely confirmations and updates: a level of service a single operator can hardly guarantee alone.",
       "Cefalù is the pilot destination; the goal is to extend this standard across Sicily and strengthen the region's competitiveness in international tourism.",
-      "The project grows out of the founder's experience: 15 years in international hospitality (Hilton) and 5 years running his own restaurant.",
+      "Vyalo grows out of its founder's more than 20 years in international hospitality, a career shaped by the customer-service culture of North America (Canada and the United States) and by restaurant ownership, and out of a clear motivation: to close the gap between what a traveller sees online and how a destination truly presents itself on the ground.",
     ],
     stage: [
-      "The platform is built and working (complete MVP); its main modules run in a pre-launch environment.",
-      "Public launch is planned after the company is created and the WhatsApp Business account is verified.",
+      "Vyalo is building its European marketing campaign and preparing the launch of its first destination pilot in Cefalù, Sicily.",
     ],
   },
   it: {
@@ -35,13 +38,13 @@ export const OFFICIAL = {
     ],
     mission: [
       "Vyalo nasce anche con una missione: elevare la cultura del servizio al cliente nel turismo, portando standard di ospitalità internazionali a ogni operatore, anche il più piccolo.",
+      "In quanto servizio di intelligenza locale affidabile, Vyalo seleziona per i suoi visitatori: mette in primo piano attività verificate e affidabili e informazioni chiare e aggiornate, lasciando da parte le scelte incerte e il rumore delle ricerche online, così che i visitatori possano dedicare il loro tempo, sempre limitato, a godersi il meglio della destinazione.",
       "Risposte immediate a qualsiasi ora, nella lingua del visitatore, con conferme e aggiornamenti puntuali: un livello di servizio che un singolo operatore difficilmente può garantire da solo.",
       "Cefalù è la destinazione pilota; l'obiettivo è estendere questo standard a tutta la Sicilia e rafforzare la competitività del territorio nel turismo internazionale.",
-      "Il progetto nasce dall'esperienza del fondatore: 15 anni nell'ospitalità internazionale (gruppo Hilton) e 5 anni come titolare di un ristorante.",
+      "Vyalo nasce da oltre 20 anni di esperienza del suo fondatore nell'ospitalità internazionale, un percorso formatosi nella cultura del servizio al cliente del Nord America (Canada e Stati Uniti) e nella gestione di un proprio ristorante, e da una motivazione precisa: colmare la distanza tra ciò che un viaggiatore vede online e il modo in cui una destinazione si presenta davvero sul posto.",
     ],
     stage: [
-      "La piattaforma è sviluppata e funzionante (MVP completo); i moduli principali sono operativi in ambiente di pre-lancio.",
-      "Il lancio pubblico è previsto dopo la costituzione della società e la verifica dell'account WhatsApp Business.",
+      "Vyalo sta costruendo la sua campagna di marketing europea e prepara il lancio del suo primo progetto pilota di destinazione a Cefalù, in Sicilia.",
     ],
   },
 } as const;
@@ -180,7 +183,7 @@ export const HOME: Record<Lang, HomeCopy> = {
       eyebrow: "About Vyalo",
       title: "Technology for a more welcoming Cefalù",
       missionTitle: "Our mission",
-      stageTitle: "Where we are today",
+      stageTitle: "What's next",
     },
     launch: {
       eyebrow: "Visiting Cefalù?",
@@ -414,7 +417,7 @@ export const HOME: Record<Lang, HomeCopy> = {
       eyebrow: "Chi siamo",
       title: "Tecnologia per una Cefalù più accogliente",
       missionTitle: "La nostra missione",
-      stageTitle: "A che punto siamo",
+      stageTitle: "Prossimi passi",
     },
     launch: {
       eyebrow: "In arrivo a Cefalù?",
