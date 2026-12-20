@@ -132,7 +132,7 @@ export const HOME: Record<Lang, HomeCopy> = {
         {
           icon: "help",
           title: "When something goes wrong",
-          body: "Lost something, feeling unwell or need the pharmacy on duty? Vyalo points you to the right person, and if you're staying with a Vyalo host it gives you their number. In an emergency it tells you to call 112 straight away.",
+          body: "Online information and contact details are often outdated or wrong, and visitors can end up stranded when every minute counts. Vyalo gives you the most direct channel to the closest, most accurate help available, so no time is lost on dead ends.",
         },
       ],
     },
@@ -328,7 +328,7 @@ export const HOME: Record<Lang, HomeCopy> = {
         {
           icon: "help",
           title: "Se qualcosa va storto",
-          body: "Hai perso qualcosa, non ti senti bene o ti serve la farmacia di turno? Vyalo ti indica la persona giusta e, se alloggi da un host Vyalo, ti dà il suo numero. In caso di emergenza ti dice subito di chiamare il 112.",
+          body: "Le informazioni e i contatti online sono spesso datati o sbagliati, e chi visita può ritrovarsi bloccato proprio quando ogni minuto conta. Vyalo ti offre il canale più diretto verso l’aiuto più vicino e affidabile disponibile, senza perdere tempo in vicoli ciechi.",
         },
       ],
     },
