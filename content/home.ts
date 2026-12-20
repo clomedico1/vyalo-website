@@ -188,7 +188,7 @@ export const HOME: Record<Lang, HomeCopy> = {
     launch: {
       eyebrow: "Visiting Cefalù?",
       title: "Be the first to try Vyalo",
-      body: "Vyalo opens to visitors once its WhatsApp Business account is verified. Leave your email and we'll write once, when it's ready.",
+      body: "Vyalo is preparing its first destination pilot in Cefalù. Send us a quick email and we'll write once, when it opens.",
     },
     faq: {
       eyebrow: "Questions",
@@ -204,7 +204,7 @@ export const HOME: Record<Lang, HomeCopy> = {
         },
         {
           q: "When can I use it?",
-          a: "Vyalo is built and being tested in Cefalù now. It opens to visitors once its WhatsApp Business account is verified. Join the launch list and we'll let you know.",
+          a: "Vyalo is preparing its first destination pilot in Cefalù. Join the launch list and we'll let you know as soon as it opens.",
         },
         {
           q: "Is Vyalo a person or AI?",
@@ -220,62 +220,24 @@ export const HOME: Record<Lang, HomeCopy> = {
         },
       ],
     },
-    form: {
-      labels: {
-        name: "Your name",
-        email: "Email",
-        phone: "Phone (optional)",
-        property: "Property name",
-        propertyType: "Type of property",
-        propertyCount: "How many properties?",
-        business: "Business name",
-        category: "What do you offer?",
-        website: "Website or Instagram (optional)",
-        visit: "When are you visiting? (optional)",
-        message: "Anything else? (optional)",
+    email: {
+      include: "Write to us and tell us:",
+      details: {
+        host: ["Your name and the name of your property", "The type of property and how many you have", "A phone number, if you'd like a call"],
+        partner: ["Your name and your business name", "What you offer", "Your website or Instagram, if you have one"],
+        launch: ["Your first name", "When you're visiting, if you know"],
       },
-      optionalName: "First name (optional)",
-      choose: "Choose…",
-      options: {
-        propertyType: { bnb: "B&B", holiday_home: "Holiday home", apartment: "Apartment", villa: "Villa", hotel: "Hotel", other: "Other" },
-        propertyCount: { "1": "One", "2-5": "2 to 5", "6+": "6 or more" },
-        category: {
-          restaurant: "Restaurant or bar",
-          boat: "Boat trips or rental",
-          experience: "Tours, classes or tastings",
-          transfer: "Taxi or transfers",
-          beach: "Beach club",
-          shop: "Shop or service",
-          other: "Something else",
-        },
-        visit: { spring_2027: "Spring 2027", summer_2027: "Summer 2027", autumn_2027: "Autumn 2027", not_sure: "Not sure yet" },
+      button: { host: "Email us about your property", partner: "Email us about your business", launch: "Email me when Vyalo opens" },
+      subject: { host: "Register my property with Vyalo", partner: "Become a Vyalo partner", launch: "Add me to the Vyalo launch list" },
+      body: {
+        host: "Hello Vyalo,\n\nName:\nProperty name:\nType of property:\nHow many properties:\nPhone (optional):\n\n",
+        partner: "Hello Vyalo,\n\nName:\nBusiness name:\nWhat we offer:\nWebsite or Instagram (optional):\n\n",
+        launch: "Hello Vyalo,\n\nPlease let me know when Vyalo opens.\n\nFirst name:\nVisiting (optional):\n",
       },
-      consent: {
-        host: "I agree that Vyalo may contact me about my property, as described in the",
-        partner: "I agree that Vyalo may contact me about my business, as described in the",
-        launch: "I agree to receive an email from Vyalo when it launches, as described in the",
-      },
+      or: "Or write to",
+      note: { host: "We reply from this address to plan the next steps together.", partner: "We reply from this address to plan the next steps together.", launch: "We'll write once, when Vyalo opens." },
+      privacy: "How we use your email: see the",
       privacyLink: "privacy notice",
-      submit: { host: "Send my property", partner: "Send my business", launch: "Notify me" },
-      sending: "Sending…",
-      errors: {
-        required: "Please fill this in",
-        email: "Please enter a valid email address",
-        phone: "Please enter a valid phone number",
-        too_long: "This is a little too long",
-        option: "Please choose an option",
-        consent: "Please tick this box to continue",
-        summary: "Please check the highlighted fields.",
-        rate: "Too many attempts. Please try again in a few minutes.",
-        network: "We couldn't send this. Please check your connection and try again.",
-        unavailable: "The form isn't connected yet. Please email us at",
-      },
-      success: {
-        host: "Thank you! Your property details are on their way to us. We'll reply by email.",
-        partner: "Thank you! Your details are on their way to us. We'll reply by email.",
-        launch: "You're on the list. We'll write once, when Vyalo opens.",
-      },
-      again: "Send another",
     },
     footer: {
       tagline: "AI technology platform for tourism and hospitality. Pilot destination: Cefalù, Sicily.",
@@ -422,7 +384,7 @@ export const HOME: Record<Lang, HomeCopy> = {
     launch: {
       eyebrow: "In arrivo a Cefalù?",
       title: "Prova Vyalo per primo",
-      body: "Vyalo apre ai visitatori dopo la verifica del suo account WhatsApp Business. Lasciaci la tua email: ti scriveremo una volta sola, quando sarà pronto.",
+      body: "Vyalo prepara il suo primo progetto pilota di destinazione a Cefalù. Mandaci una breve email: ti scriveremo una volta sola, quando aprirà.",
     },
     faq: {
       eyebrow: "Domande",
@@ -438,7 +400,7 @@ export const HOME: Record<Lang, HomeCopy> = {
         },
         {
           q: "Quando potrò usarlo?",
-          a: "Vyalo è già sviluppato e in prova a Cefalù. Apre ai visitatori dopo la verifica del suo account WhatsApp Business. Iscriviti alla lista e ti avviseremo.",
+          a: "Vyalo prepara il suo primo progetto pilota di destinazione a Cefalù. Iscriviti alla lista e ti avviseremo appena apre.",
         },
         {
           q: "Vyalo è una persona o un'intelligenza artificiale?",
@@ -454,62 +416,24 @@ export const HOME: Record<Lang, HomeCopy> = {
         },
       ],
     },
-    form: {
-      labels: {
-        name: "Nome e cognome",
-        email: "Email",
-        phone: "Telefono (facoltativo)",
-        property: "Nome della struttura",
-        propertyType: "Tipo di struttura",
-        propertyCount: "Quante strutture?",
-        business: "Nome dell'attività",
-        category: "Cosa offri?",
-        website: "Sito web o Instagram (facoltativo)",
-        visit: "Quando vieni? (facoltativo)",
-        message: "Vuoi aggiungere qualcosa? (facoltativo)",
+    email: {
+      include: "Scrivici e raccontaci:",
+      details: {
+        host: ["Il tuo nome e il nome della struttura", "Il tipo di struttura e quante ne gestisci", "Un numero di telefono, se preferisci una chiamata"],
+        partner: ["Il tuo nome e il nome dell'attività", "Cosa offri", "Il sito web o Instagram, se ce l'hai"],
+        launch: ["Il tuo nome", "Quando verrai, se lo sai già"],
       },
-      optionalName: "Nome (facoltativo)",
-      choose: "Scegli…",
-      options: {
-        propertyType: { bnb: "B&B", holiday_home: "Casa vacanze", apartment: "Appartamento", villa: "Villa", hotel: "Hotel", other: "Altro" },
-        propertyCount: { "1": "Una", "2-5": "Da 2 a 5", "6+": "6 o più" },
-        category: {
-          restaurant: "Ristorante o bar",
-          boat: "Gite o noleggio barche",
-          experience: "Tour, corsi o degustazioni",
-          transfer: "Taxi o transfer",
-          beach: "Lido",
-          shop: "Negozio o servizio",
-          other: "Altro",
-        },
-        visit: { spring_2027: "Primavera 2027", summer_2027: "Estate 2027", autumn_2027: "Autunno 2027", not_sure: "Non so ancora" },
+      button: { host: "Scrivici per la tua struttura", partner: "Scrivici per la tua attività", launch: "Avvisami quando Vyalo apre" },
+      subject: { host: "Registrare la mia struttura su Vyalo", partner: "Diventare partner di Vyalo", launch: "Iscrivimi alla lista di lancio di Vyalo" },
+      body: {
+        host: "Ciao Vyalo,\n\nNome:\nNome della struttura:\nTipo di struttura:\nNumero di strutture:\nTelefono (facoltativo):\n\n",
+        partner: "Ciao Vyalo,\n\nNome:\nNome dell'attività:\nCosa offriamo:\nSito web o Instagram (facoltativo):\n\n",
+        launch: "Ciao Vyalo,\n\nAvvisatemi quando Vyalo apre.\n\nNome:\nPeriodo della visita (facoltativo):\n",
       },
-      consent: {
-        host: "Accetto di essere ricontattato da Vyalo per la mia struttura, come descritto nell'",
-        partner: "Accetto di essere ricontattato da Vyalo per la mia attività, come descritto nell'",
-        launch: "Accetto di ricevere un'email da Vyalo al momento del lancio, come descritto nell'",
-      },
+      or: "Oppure scrivi a",
+      note: { host: "Ti risponderemo da questo indirizzo per organizzare insieme i prossimi passi.", partner: "Ti risponderemo da questo indirizzo per organizzare insieme i prossimi passi.", launch: "Ti scriveremo una volta sola, quando Vyalo aprirà." },
+      privacy: "Come usiamo la tua email: vedi l'",
       privacyLink: "informativa privacy",
-      submit: { host: "Invia la mia struttura", partner: "Invia la mia attività", launch: "Avvisami" },
-      sending: "Invio in corso…",
-      errors: {
-        required: "Campo obbligatorio",
-        email: "Inserisci un indirizzo email valido",
-        phone: "Inserisci un numero di telefono valido",
-        too_long: "Il testo è un po' troppo lungo",
-        option: "Scegli un'opzione",
-        consent: "Spunta la casella per continuare",
-        summary: "Controlla i campi evidenziati.",
-        rate: "Troppi tentativi. Riprova tra qualche minuto.",
-        network: "Non siamo riusciti a inviare. Controlla la connessione e riprova.",
-        unavailable: "Il modulo non è ancora collegato. Scrivici a",
-      },
-      success: {
-        host: "Grazie! I dati della tua struttura sono in arrivo. Ti risponderemo via email.",
-        partner: "Grazie! I tuoi dati sono in arrivo. Ti risponderemo via email.",
-        launch: "Sei in lista. Ti scriveremo una volta sola, quando Vyalo aprirà.",
-      },
-      again: "Invia un'altra richiesta",
     },
     footer: {
       tagline: "Piattaforma tecnologica basata sull'intelligenza artificiale per il turismo e l'ospitalità. Destinazione pilota: Cefalù, Sicilia.",
@@ -523,7 +447,7 @@ export const HOME: Record<Lang, HomeCopy> = {
 };
 
 type Item = { icon: IconName; title: string; body: string };
-type LeadKind = "host" | "partner" | "launch";
+export type LeadKind = "host" | "partner" | "launch";
 
 export type HomeCopy = {
   meta: { title: string; description: string };
@@ -539,18 +463,16 @@ export type HomeCopy = {
   about: { eyebrow: string; title: string; missionTitle: string; stageTitle: string };
   launch: { eyebrow: string; title: string; body: string };
   faq: { eyebrow: string; title: string; items: { q: string; a: string }[] };
-  form: {
-    labels: Record<string, string>;
-    optionalName: string;
-    choose: string;
-    options: Record<string, Record<string, string>>;
-    consent: Record<LeadKind, string>;
+  email: {
+    include: string;
+    details: Record<LeadKind, string[]>;
+    button: Record<LeadKind, string>;
+    subject: Record<LeadKind, string>;
+    body: Record<LeadKind, string>;
+    or: string;
+    note: Record<LeadKind, string>;
+    privacy: string;
     privacyLink: string;
-    submit: Record<LeadKind, string>;
-    sending: string;
-    errors: Record<string, string>;
-    success: Record<LeadKind, string>;
-    again: string;
   };
   footer: { tagline: string; privacy: string; cookies: string; contact: string; rights: string; top: string };
 };

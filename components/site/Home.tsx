@@ -6,7 +6,7 @@ import { CefaluArt } from "./CefaluArt";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { Icon } from "./Icon";
-import { LeadForm } from "./LeadForm";
+import { EmailCta } from "./EmailCta";
 import { Logo } from "./Logo";
 import { Reveal } from "./Reveal";
 import { Eyebrow, Title } from "./Section";
@@ -246,7 +246,7 @@ export function Home({ lang }: { lang: Lang }) {
           points={c.hosts.points}
           formTitle={c.hosts.formTitle}
           formIntro={c.hosts.formIntro}
-          form={<LeadForm kind="host" lang={lang} copy={c.form} privacyHref={privacyHref} />}
+          form={<EmailCta kind="host" copy={c.email} privacyHref={privacyHref} />}
         />
 
         {/* ───────────── Partners ───────────── */}
@@ -260,7 +260,7 @@ export function Home({ lang }: { lang: Lang }) {
           points={c.partners.points}
           formTitle={c.partners.formTitle}
           formIntro={c.partners.formIntro}
-          form={<LeadForm kind="partner" lang={lang} copy={c.form} privacyHref={privacyHref} />}
+          form={<EmailCta kind="partner" copy={c.email} privacyHref={privacyHref} />}
         />
 
         {/* ───────────── About ───────────── */}
@@ -320,7 +320,7 @@ export function Home({ lang }: { lang: Lang }) {
                     <p className="mt-5 max-w-md text-[17px] leading-[1.65] text-white/85">{c.launch.body}</p>
                   </div>
                   <div className="rounded-3xl bg-white p-5 text-ink shadow-[0_30px_60px_-30px_rgba(0,0,0,0.5)] sm:p-7">
-                    <LeadForm kind="launch" lang={lang} copy={c.form} privacyHref={privacyHref} tone="card" />
+                    <EmailCta kind="launch" copy={c.email} privacyHref={privacyHref} />
                   </div>
                 </div>
               </div>
