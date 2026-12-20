@@ -54,7 +54,7 @@ export function Home({ lang }: { lang: Lang }) {
 
       <main id="main">
         {/* ───────────── Hero ───────────── */}
-        <section className="relative isolate -mt-[68px] overflow-hidden pt-[68px]">
+        <section className="relative isolate -mt-[80px] overflow-hidden pt-[80px]">
           <div
             aria-hidden
             className="absolute inset-0 -z-10"
