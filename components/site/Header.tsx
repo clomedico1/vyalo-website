@@ -80,7 +80,7 @@ export function Header({
       </a>
       <div className="mx-auto flex h-[108px] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <a href={home} className="shrink-0 self-start pt-[22px]" aria-label="Vyalo">
-          <Logo size={64} />
+          <Logo size={58} />
         </a>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">

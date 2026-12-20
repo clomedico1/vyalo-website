@@ -8,7 +8,7 @@ export function Footer({ lang, copy, enHref, itHref }: { lang: Lang; copy: HomeC
       <div className="mx-auto max-w-6xl px-4 pb-10 pt-14 sm:px-6">
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
-            <Logo tone="light" size={64} />
+            <Logo tone="light" size={58} />
             <p className="mt-5 text-[14.5px] leading-relaxed text-white/65">{copy.tagline}</p>
           </div>
           <div className="grid grid-cols-2 gap-x-12 gap-y-3 text-[14.5px] sm:grid-cols-3">

@@ -73,7 +73,7 @@ export function Home({ lang }: { lang: Lang }) {
                 </p>
               </Reveal>
               <Reveal delay={0.05}>
-                <Title as="h1" className="mt-6 text-[clamp(2.7rem,10.5vw,5.4rem)] leading-[0.95] tracking-[-0.05em]">
+                <Title as="h1" className="mt-6 text-[clamp(2.4rem,9.2vw,4.7rem)] leading-[0.95] tracking-[-0.05em]">
                   {c.hero.title}
                 </Title>
               </Reveal>
@@ -126,13 +126,13 @@ export function Home({ lang }: { lang: Lang }) {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <Reveal className="max-w-2xl">
               <Eyebrow>{c.how.eyebrow}</Eyebrow>
-              <Title className="text-[clamp(2rem,5.5vw,3.2rem)] leading-[1.04]">{c.how.title}</Title>
+              <Title className="text-[clamp(1.8rem,4.9vw,2.8rem)] leading-[1.04]">{c.how.title}</Title>
             </Reveal>
             <ol className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-3">
               {c.how.steps.map((s, i) => (
                 <Reveal key={s.title} delay={i * 0.08}>
                   <li className="relative h-full overflow-hidden rounded-3xl border border-line bg-white p-7 shadow-[0_1px_2px_rgba(14,20,17,0.04)]">
-                    <span className="font-display text-[56px] font-extrabold leading-none tracking-[-0.05em] text-green/90">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="font-display text-[48px] font-extrabold leading-none tracking-[-0.05em] text-green/90">{String(i + 1).padStart(2, "0")}</span>
                     <h3 className="mt-5 text-[20px] font-bold leading-snug tracking-[-0.01em] text-ink">{s.title}</h3>
                     <p className="mt-2.5 text-[15.5px] leading-[1.65] text-muted">{s.body}</p>
                   </li>
@@ -152,7 +152,7 @@ export function Home({ lang }: { lang: Lang }) {
           <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
             <Reveal>
               <Eyebrow tone="white">{c.points.eyebrow}</Eyebrow>
-              <Title tone="light" dot="text-white/60" className="text-[clamp(2rem,5.5vw,3.2rem)] leading-[1.04]">
+              <Title tone="light" dot="text-white/60" className="text-[clamp(1.8rem,4.9vw,2.8rem)] leading-[1.04]">
                 {c.points.title}
               </Title>
               <p className="mt-6 max-w-xl text-[17px] leading-[1.7] text-white/80">{c.points.lead}</p>
@@ -184,7 +184,7 @@ export function Home({ lang }: { lang: Lang }) {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <Reveal className="max-w-2xl">
               <Eyebrow>{c.ask.eyebrow}</Eyebrow>
-              <Title className="text-[clamp(2rem,5.5vw,3.2rem)] leading-[1.04]">{c.ask.title}</Title>
+              <Title className="text-[clamp(1.8rem,4.9vw,2.8rem)] leading-[1.04]">{c.ask.title}</Title>
             </Reveal>
             <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {c.ask.items.map((it, i) => (
@@ -216,7 +216,7 @@ export function Home({ lang }: { lang: Lang }) {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <Reveal className="max-w-2xl">
               <Eyebrow tone="light">{c.trust.eyebrow}</Eyebrow>
-              <Title tone="light" className="text-[clamp(2rem,5.5vw,3.2rem)] leading-[1.04]">
+              <Title tone="light" className="text-[clamp(1.8rem,4.9vw,2.8rem)] leading-[1.04]">
                 {c.trust.title}
               </Title>
             </Reveal>
@@ -268,7 +268,7 @@ export function Home({ lang }: { lang: Lang }) {
           <div className="mx-auto max-w-3xl px-4 sm:px-6">
             <Reveal>
               <Eyebrow>{c.about.eyebrow}</Eyebrow>
-              <Title className="text-[clamp(2rem,5.5vw,3.2rem)] leading-[1.04]">{c.about.title}</Title>
+              <Title className="text-[clamp(1.8rem,4.9vw,2.8rem)] leading-[1.04]">{c.about.title}</Title>
             </Reveal>
             <Reveal delay={0.05}>
               <div className="mt-8 space-y-5 text-[18px] leading-[1.7] text-ink-2 sm:text-[19px]">
@@ -314,7 +314,7 @@ export function Home({ lang }: { lang: Lang }) {
                 <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1fr_1.05fr]">
                   <div>
                     <p className="mb-3 text-[13px] font-bold uppercase tracking-[0.16em] text-white/75">{c.launch.eyebrow}</p>
-                    <Title tone="light" className="text-[clamp(2.1rem,6vw,3.6rem)] leading-[1.02] [&>span]:!text-white/80">
+                    <Title tone="light" className="text-[clamp(1.9rem,5.3vw,3.15rem)] leading-[1.02] [&>span]:!text-white/80">
                       {c.launch.title}
                     </Title>
                     <p className="mt-5 max-w-md text-[17px] leading-[1.65] text-white/85">{c.launch.body}</p>
@@ -333,7 +333,7 @@ export function Home({ lang }: { lang: Lang }) {
           <div className="mx-auto max-w-3xl px-4 sm:px-6">
             <Reveal>
               <Eyebrow>{c.faq.eyebrow}</Eyebrow>
-              <Title className="text-[clamp(2rem,5.5vw,3.2rem)] leading-[1.04]">{c.faq.title}</Title>
+              <Title className="text-[clamp(1.8rem,4.9vw,2.8rem)] leading-[1.04]">{c.faq.title}</Title>
             </Reveal>
             <div className="mt-10 divide-y divide-ink/10 rounded-3xl bg-white px-5 sm:px-7">
               {c.faq.items.map((f) => (

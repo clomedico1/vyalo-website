@@ -28,7 +28,7 @@ export function LegalPage({ lang, doc, path }: { lang: Lang; doc: LegalDoc; path
       <Header lang={lang} nav={c.nav} home={localePath(lang, "/")} enHref={enHref} itHref={itHref} sections={false} />
       <main id="main" className="bg-paper">
         <article className="mx-auto max-w-3xl px-4 pb-24 pt-10 sm:px-6 sm:pt-16">
-          <Title as="h1" className="text-[clamp(2.2rem,7vw,3.4rem)] leading-[1.02]">
+          <Title as="h1" className="text-[clamp(2rem,6.2vw,3rem)] leading-[1.02]">
             {doc.title}
           </Title>
           <p className="mt-4 text-[14px] text-muted">{doc.updated}</p>
