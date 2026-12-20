@@ -81,8 +81,8 @@ export const HOME: Record<Lang, HomeCopy> = {
       title: "As easy as texting a friend who lives here",
       steps: [
         {
-          title: "Scan the QR code at your stay",
-          body: "Your host's Vyalo QR code opens a WhatsApp chat that already knows where you're staying. No app, no sign-up.",
+          title: "Scan a Vyalo QR code at your stay or around town",
+          body: "You'll find one where you're staying and at Vyalo points around Cefalù. It opens a WhatsApp chat straight away: no app, no sign-up. Scan your host's code and Vyalo already knows where you're staying.",
         },
         {
           title: "Ask in your own words",
@@ -106,7 +106,7 @@ export const HOME: Record<Lang, HomeCopy> = {
         {
           icon: "help",
           title: "When something goes wrong",
-          body: "Lost something, feeling unwell or need your host? Vyalo points you to the right person. In an emergency it tells you to call 112 straight away.",
+          body: "Lost something, feeling unwell or need the pharmacy on duty? Vyalo points you to the right person, and if you're staying with a Vyalo host it gives you their number. In an emergency it tells you to call 112 straight away.",
         },
       ],
     },
@@ -168,7 +168,11 @@ export const HOME: Record<Lang, HomeCopy> = {
       items: [
         {
           q: "Do I need to download an app?",
-          a: "No. Vyalo works inside WhatsApp, which you probably already have. You scan your host's QR code and start writing.",
+          a: "No. Vyalo works inside WhatsApp, which you probably already have. Scan a Vyalo QR code, at your stay or at a Vyalo point around town, and start writing.",
+        },
+        {
+          q: "Do I need to stay with a Vyalo host?",
+          a: "No. Vyalo is for every visitor to Cefalù, wherever you're staying. Your host's code adds one thing: Vyalo knows where you're staying and can put you in touch with your host.",
         },
         {
           q: "When can I use it?",
@@ -286,8 +290,8 @@ export const HOME: Record<Lang, HomeCopy> = {
       title: "Semplice come scrivere a un amico che vive qui",
       steps: [
         {
-          title: "Inquadra il QR code del tuo alloggio",
-          body: "Il QR code Vyalo del tuo host apre una chat WhatsApp che sa già dove alloggi. Niente app, niente registrazione.",
+          title: "Inquadra un QR code Vyalo nel tuo alloggio o in città",
+          body: "Lo trovi dove alloggi e nei punti Vyalo in giro per Cefalù. Apre subito una chat WhatsApp: niente app, niente registrazione. Se inquadri quello del tuo host, Vyalo sa già dove alloggi.",
         },
         {
           title: "Chiedi con parole tue",
@@ -311,7 +315,7 @@ export const HOME: Record<Lang, HomeCopy> = {
         {
           icon: "help",
           title: "Se qualcosa va storto",
-          body: "Hai perso qualcosa, non ti senti bene o ti serve il tuo host? Vyalo ti indica la persona giusta. In caso di emergenza ti dice subito di chiamare il 112.",
+          body: "Hai perso qualcosa, non ti senti bene o ti serve la farmacia di turno? Vyalo ti indica la persona giusta e, se alloggi da un host Vyalo, ti dà il suo numero. In caso di emergenza ti dice subito di chiamare il 112.",
         },
       ],
     },
@@ -373,7 +377,11 @@ export const HOME: Record<Lang, HomeCopy> = {
       items: [
         {
           q: "Devo scaricare un'app?",
-          a: "No. Vyalo funziona dentro WhatsApp, che probabilmente hai già. Inquadri il QR code del tuo host e inizi a scrivere.",
+          a: "No. Vyalo funziona dentro WhatsApp, che probabilmente hai già. Inquadri un QR code Vyalo, nel tuo alloggio o in un punto Vyalo in città, e inizi a scrivere.",
+        },
+        {
+          q: "Devo alloggiare da un host Vyalo?",
+          a: "No. Vyalo è per tutti i visitatori di Cefalù, ovunque tu alloggi. Il QR code del tuo host aggiunge solo una cosa: Vyalo sa dove alloggi e può metterti in contatto con il tuo host.",
         },
         {
           q: "Quando potrò usarlo?",
