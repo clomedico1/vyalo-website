@@ -175,13 +175,13 @@ const EN: Scene[] = [
         after: 1800,
       },
       { t: "insight", icon: "💬", text: "Tap a number, or just say what you need" },
-      { t: "me", text: "Fresh fish tonight for 2, somewhere with a sea view? 🐟" },
+      { t: "me", text: "Romantic dinner for 2 tonight? Great seafood and good wine 🍷" },
       {
         t: "bot",
         think: 2100,
         text:
-          "Lovely! 🌅 For fresh fish with the sea right beside you, I'd go for:\n\n" +
-          "🐟 *Vecchia Marina*\nWaterfront dining in the old town, with views straight over the sea.\n\n" +
+          "Lovely! 🌙 For a romantic seafood dinner with a real wine focus, I'd go for:\n\n" +
+          "🍷 *La Galleria*\nIn the heart of the old town: creative Sicilian seafood, wine, art and culture under one roof.\n\n" +
           "Shall I ask them for a table for 2 tonight? What time suits you?",
         after: 600,
       },
@@ -189,9 +189,9 @@ const EN: Scene[] = [
         t: "card",
         from: "bot",
         kind: "partner",
-        art: "sea",
-        title: "Vecchia Marina",
-        subtitle: "Waterfront dining · Cefalù",
+        art: "courtyard",
+        title: "La Galleria",
+        subtitle: "Seafood, wine & art · Cefalù",
         meta: "✓ Vyalo verified partner",
       },
       { t: "insight", icon: "✓", text: "Only verified local partners. Never ads." },
@@ -199,21 +199,21 @@ const EN: Scene[] = [
       {
         t: "bot",
         text:
-          "Perfect, Emma. 📨 I've sent your request to *Vecchia Marina*:\n\n" +
+          "Perfect, Emma. 📨 I've sent your request to *La Galleria*:\n\n" +
           "🍽 Table for 2\n🕣 Tonight, 20:30\n\n" +
           "I'll message you here the moment they reply.",
       },
       { t: "insight", icon: "📨", text: "Vyalo asks the restaurant for you" },
       { t: "skip", label: "6 minutes later" },
-      { t: "notify", body: "✅ Vecchia Marina confirmed your table for 20:30" },
+      { t: "notify", body: "✅ La Galleria confirmed your table for 20:30" },
       {
         t: "bot",
         think: 800,
         text:
-          "✅ *Confirmed by Vecchia Marina!*\n\n" +
+          "✅ *Confirmed by La Galleria!*\n\n" +
           "🍽 Table for 2 · tonight 20:30\n" +
           "👤 Emma\n" +
-          "📍 Via Vittorio Emanuele 73/75\n\n" +
+          "📍 Via XXV Novembre 22/24\n\n" +
           "Buon appetito! 🍷",
       },
       { t: "insight", icon: "✅", text: "A real confirmation, from the real restaurant" },
@@ -403,13 +403,13 @@ const IT: Scene[] = [
         after: 1800,
       },
       { t: "insight", icon: "💬", text: "Scegli un numero, o scrivi semplicemente cosa ti serve" },
-      { t: "me", text: "Pesce fresco stasera per 2, in un posto vista mare? 🐟" },
+      { t: "me", text: "Cena romantica per 2 stasera? Ottimo pesce e buon vino 🍷" },
       {
         t: "bot",
         think: 2100,
         text:
-          "Ottima idea! 🌅 Per del pesce fresco con il mare a due passi, ti consiglio:\n\n" +
-          "🐟 *Vecchia Marina*\nCucina sul lungomare del centro storico, con vista diretta sul mare.\n\n" +
+          "Ottima idea! 🌙 Per una cena romantica di pesce, con un vero occhio per il vino, ti consiglio:\n\n" +
+          "🍷 *La Galleria*\nNel cuore del centro storico: pesce siciliano creativo, vino, arte e cultura sotto lo stesso tetto.\n\n" +
           "Chiedo un tavolo per 2 stasera? A che ora preferisci?",
         after: 600,
       },
@@ -417,9 +417,9 @@ const IT: Scene[] = [
         t: "card",
         from: "bot",
         kind: "partner",
-        art: "sea",
-        title: "Vecchia Marina",
-        subtitle: "Sul mare · Cefalù",
+        art: "courtyard",
+        title: "La Galleria",
+        subtitle: "Pesce, vino e arte · Cefalù",
         meta: "✓ Partner verificato Vyalo",
       },
       { t: "insight", icon: "✓", text: "Solo partner locali verificati. Mai pubblicità." },
@@ -427,21 +427,21 @@ const IT: Scene[] = [
       {
         t: "bot",
         text:
-          "Perfetto, Giulia. 📨 Ho inviato la tua richiesta a *Vecchia Marina*:\n\n" +
+          "Perfetto, Giulia. 📨 Ho inviato la tua richiesta a *La Galleria*:\n\n" +
           "🍽 Tavolo per 2\n🕣 Stasera, 20:30\n\n" +
           "Ti scrivo qui appena rispondono.",
       },
       { t: "insight", icon: "📨", text: "Vyalo contatta il ristorante per te" },
       { t: "skip", label: "6 minuti dopo" },
-      { t: "notify", body: "✅ Vecchia Marina ha confermato il tuo tavolo per le 20:30" },
+      { t: "notify", body: "✅ La Galleria ha confermato il tuo tavolo per le 20:30" },
       {
         t: "bot",
         think: 800,
         text:
-          "✅ *Confermato da Vecchia Marina!*\n\n" +
+          "✅ *Confermato da La Galleria!*\n\n" +
           "🍽 Tavolo per 2 · stasera 20:30\n" +
           "👤 Giulia\n" +
-          "📍 Via Vittorio Emanuele 73/75\n\n" +
+          "📍 Via XXV Novembre 22/24\n\n" +
           "Buon appetito! 🍷",
       },
       { t: "insight", icon: "✅", text: "Una conferma vera, dal ristorante vero" },
