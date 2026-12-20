@@ -67,6 +67,29 @@ const PATHS: Record<IconName | "arrow" | "tick" | "plus" | "mail", React.ReactNo
       <path d="m8.8 10.2 2 2 4.4-4.2" />
     </>
   ),
+  train: (
+    <>
+      <rect x="6" y="3" width="12" height="13" rx="3" />
+      <path d="M6 10h12M9.5 6.5h5" />
+      <circle cx="9.3" cy="13" r=".9" />
+      <circle cx="14.7" cy="13" r=".9" />
+      <path d="m8.5 16-2.5 5M15.5 16l2.5 5M7.2 18.5h9.6" />
+    </>
+  ),
+  home: (
+    <>
+      <path d="M4 11 12 4l8 7" />
+      <path d="M6 9.5V20h12V9.5" />
+      <path d="M10 20v-5.5h4V20" />
+    </>
+  ),
+  store: (
+    <>
+      <path d="M4 9.5 5.5 4h13L20 9.5" />
+      <path d="M4 9.5c0 1.4 1.1 2.5 2.7 2.5s2.6-1.1 2.6-2.5c0 1.4 1.1 2.5 2.7 2.5s2.7-1.1 2.7-2.5c0 1.4 1 2.5 2.6 2.5S20 10.9 20 9.5" />
+      <path d="M5.5 12v8h13v-8M10 20v-4.5h4V20" />
+    </>
+  ),
   arrow: <path d="M5 12h14M13 6l6 6-6 6" />,
   tick: <path d="m5 12.5 4.2 4.2L19 7" />,
   plus: <path d="M12 5v14M5 12h14" />,

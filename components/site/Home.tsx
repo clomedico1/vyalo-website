@@ -7,6 +7,7 @@ import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { Icon } from "./Icon";
 import { LeadForm } from "./LeadForm";
+import { Logo } from "./Logo";
 import { Reveal } from "./Reveal";
 import { Eyebrow, Title } from "./Section";
 
@@ -139,6 +140,43 @@ export function Home({ lang }: { lang: Lang }) {
               ))}
             </ol>
           </div>
+        </section>
+
+        {/* ───────────── Vyalo points ───────────── */}
+        <section id="points" className="relative isolate overflow-hidden bg-green-deep py-20 text-white sm:py-28">
+          <div
+            aria-hidden
+            className="absolute inset-0 -z-10"
+            style={{ background: "radial-gradient(55% 70% at 100% 0%, rgba(255,255,255,0.10), transparent 70%), radial-gradient(45% 60% at 0% 100%, rgba(0,0,0,0.18), transparent 70%)" }}
+          />
+          <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
+            <Reveal>
+              <Eyebrow tone="white">{c.points.eyebrow}</Eyebrow>
+              <Title tone="light" dot="text-white/60" className="text-[clamp(2rem,5.5vw,3.2rem)] leading-[1.04]">
+                {c.points.title}
+              </Title>
+              <p className="mt-6 max-w-xl text-[17px] leading-[1.7] text-white/80">{c.points.lead}</p>
+            </Reveal>
+            <Reveal delay={0.08} className="flex justify-center lg:justify-end">
+              <PointStand copy={c.points.stand} />
+            </Reveal>
+          </div>
+          <ol className="mx-auto mt-14 grid max-w-6xl grid-cols-1 gap-4 px-4 sm:px-6 md:grid-cols-3">
+            {c.points.items.map((it, i) => (
+              <Reveal key={it.title} delay={i * 0.08}>
+                <li className="relative h-full rounded-3xl border border-white/15 bg-white/[0.07] p-6 backdrop-blur-sm">
+                  <div className="flex items-center gap-3">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-green-deep">
+                      <Icon name={it.icon} className="h-6 w-6" />
+                    </span>
+                    <span className="font-display text-[13px] font-bold uppercase tracking-[0.14em] text-white/55">{String(i + 1).padStart(2, "0")}</span>
+                  </div>
+                  <h3 className="mt-5 text-[19px] font-bold tracking-[-0.01em]">{it.title}</h3>
+                  <p className="mt-2 text-[15.5px] leading-[1.6] text-white/75">{it.body}</p>
+                </li>
+              </Reveal>
+            ))}
+          </ol>
         </section>
 
         {/* ───────────── What to ask ───────────── */}
@@ -369,5 +407,50 @@ function Audience({
         </Reveal>
       </div>
     </section>
+  );
+}
+
+function hashCell(x: number, y: number) {
+  let h = Math.imul(x + 1, 374761393) + Math.imul(y + 1, 668265263);
+  h = Math.imul(h ^ (h >>> 13), 1274126177);
+  return (h ^ (h >>> 16)) >>> 0;
+}
+
+/** A Vyalo point: the counter stand visitors scan (decorative; the pattern is not a real code). */
+function PointStand({ copy }: { copy: Record<"scan" | "chat" | "book" | "caption", string> }) {
+  // Deterministic decorative grid (21×21) with the three finder squares of a QR code.
+  const N = 21;
+  const finder = (x: number, y: number) =>
+    [[0, 0], [N - 7, 0], [0, N - 7]].some(([fx, fy]) => x >= fx && x < fx + 7 && y >= fy && y < fy + 7);
+  const cells: [number, number][] = [];
+  for (let y = 0; y < N; y++)
+    for (let x = 0; x < N; x++) if (!finder(x, y) && hashCell(x, y) % 100 < 46) cells.push([x, y]);
+  return (
+    <figure className="relative w-[250px] sm:w-[280px]" aria-label={copy.caption}>
+      <div className="rounded-[28px] bg-white p-5 text-ink shadow-[0_40px_80px_-30px_rgba(0,0,0,0.55)]">
+        <div className="flex items-center justify-between">
+          <Logo size={30} place={false} />
+          <span className="rounded-full bg-green-soft px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-green-deep">{copy.caption}</span>
+        </div>
+        <svg viewBox={`-2 -2 ${N + 4} ${N + 4}`} className="mt-4 w-full rounded-2xl bg-paper p-1" aria-hidden>
+          {[[0, 0], [N - 7, 0], [0, N - 7]].map(([x, y]) => (
+            <g key={`${x}-${y}`}>
+              <rect x={x + 0.5} y={y + 0.5} width={6} height={6} rx={1.4} fill="none" stroke="currentColor" strokeWidth={1} />
+              <rect x={x + 2} y={y + 2} width={3} height={3} rx={0.7} fill="currentColor" />
+            </g>
+          ))}
+          {cells.map(([x, y]) => (
+            <rect key={`${x}.${y}`} x={x + 0.08} y={y + 0.08} width={0.84} height={0.84} rx={0.25} fill="currentColor" />
+          ))}
+        </svg>
+        <div className="mt-4 grid grid-cols-3 gap-1.5 text-center text-[12px] font-bold">
+          {[copy.scan, copy.chat, copy.book].map((w, i) => (
+            <span key={w} className={`rounded-full py-1.5 ${i === 2 ? "bg-green text-white" : "bg-green-soft text-green-deep"}`}>{w}</span>
+          ))}
+        </div>
+      </div>
+      <div aria-hidden className="mx-auto h-5 w-24 rounded-b-2xl bg-white/85" />
+      <div aria-hidden className="mx-auto h-2 w-44 rounded-full bg-black/25 blur-[2px]" />
+    </figure>
   );
 }

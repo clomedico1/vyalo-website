@@ -46,7 +46,7 @@ export const OFFICIAL = {
   },
 } as const;
 
-export type IconName = "fork" | "boat" | "car" | "dome" | "sun" | "help" | "shield" | "check" | "globe" | "chat";
+export type IconName = "fork" | "boat" | "car" | "dome" | "sun" | "help" | "shield" | "check" | "globe" | "chat" | "train" | "home" | "store";
 
 export const HOME: Record<Lang, HomeCopy> = {
   en: {
@@ -82,7 +82,7 @@ export const HOME: Record<Lang, HomeCopy> = {
       steps: [
         {
           title: "Scan a Vyalo QR code at your stay or around town",
-          body: "You'll find one where you're staying and at Vyalo points around Cefalù. It opens a WhatsApp chat straight away: no app, no sign-up. Scan your host's code and Vyalo already knows where you're staying.",
+          body: "You'll find one where you're staying and at Vyalo points around town, from Cefalù train station to the counters of our partner businesses. It opens a WhatsApp chat straight away: no app, no sign-up. Scan your host's code and Vyalo already knows where you're staying.",
         },
         {
           title: "Ask in your own words",
@@ -91,6 +91,29 @@ export const HOME: Record<Lang, HomeCopy> = {
         {
           title: "Vyalo arranges it with the locals",
           body: "It checks with the restaurant, skipper or driver and sends you their confirmation right in the chat.",
+        },
+      ],
+    },
+    points: {
+      eyebrow: "Vyalo points",
+      title: "From the moment you arrive, Vyalo is one scan away",
+      lead: "Vyalo isn't tied to one hotel or one app. Look for the Vyalo point wherever you are in Cefalù: scan it, and the same chat follows you from the station to dinner.",
+      stand: { scan: "Scan", chat: "Chat", book: "Book", caption: "Vyalo point" },
+      items: [
+        {
+          icon: "train",
+          title: "Cefalù train station",
+          body: "Step off the train and scan the Vyalo point: a taxi to your stay, the walk to the old town or what's open right now, before you've left the station.",
+        },
+        {
+          icon: "home",
+          title: "Where you're staying",
+          body: "Your host's code tells Vyalo where you're staying, so directions start from your door and your host is one message away.",
+        },
+        {
+          icon: "store",
+          title: "At partner counters",
+          body: "Restaurants, shops and beach clubs keep a Vyalo point at the counter. Scan it while you wait and book tonight's table or tomorrow's boat.",
         },
       ],
     },
@@ -145,6 +168,8 @@ export const HOME: Record<Lang, HomeCopy> = {
       points: [
         "Requests arrive on WhatsApp in Italian, with the date, time, number of people and name. You confirm with one reply.",
         "Vyalo works with a small, selected group of verified local businesses.",
+        "A Vyalo point at your counter: a QR stand by the till or on the tables. Visitors who walk in ask Vyalo in their own language, so your staff stop answering the same questions in five languages.",
+        "Your business becomes part of the Vyalo network across Cefalù, from the train station to your neighbours' counters, and Vyalo can suggest you to every visitor who asks for what you offer.",
         "Visitors arrive informed: your opening hours, deposits and how to reach you are explained before they come.",
         "Terms are agreed with each partner directly.",
       ],
@@ -291,7 +316,7 @@ export const HOME: Record<Lang, HomeCopy> = {
       steps: [
         {
           title: "Inquadra un QR code Vyalo nel tuo alloggio o in città",
-          body: "Lo trovi dove alloggi e nei punti Vyalo in giro per Cefalù. Apre subito una chat WhatsApp: niente app, niente registrazione. Se inquadri quello del tuo host, Vyalo sa già dove alloggi.",
+          body: "Lo trovi dove alloggi e nei punti Vyalo in città, dalla stazione di Cefalù al bancone delle attività partner. Apre subito una chat WhatsApp: niente app, niente registrazione. Se inquadri quello del tuo host, Vyalo sa già dove alloggi.",
         },
         {
           title: "Chiedi con parole tue",
@@ -300,6 +325,29 @@ export const HOME: Record<Lang, HomeCopy> = {
         {
           title: "Vyalo si accorda con chi è del posto",
           body: "Sente il ristorante, lo skipper o l'autista e ti manda la loro conferma direttamente in chat.",
+        },
+      ],
+    },
+    points: {
+      eyebrow: "Punti Vyalo",
+      title: "Dal momento in cui arrivi, Vyalo è a portata di QR",
+      lead: "Vyalo non è legato a un solo albergo o a un'app. Cerca il punto Vyalo ovunque tu sia a Cefalù: lo inquadri e la stessa chat ti accompagna dalla stazione fino a cena.",
+      stand: { scan: "Inquadra", chat: "Chiedi", book: "Prenota", caption: "Punto Vyalo" },
+      items: [
+        {
+          icon: "train",
+          title: "Stazione di Cefalù",
+          body: "Scendi dal treno e inquadra il punto Vyalo: un taxi per l'alloggio, la strada a piedi per il centro storico o cosa è aperto adesso, prima ancora di uscire dalla stazione.",
+        },
+        {
+          icon: "home",
+          title: "Dove alloggi",
+          body: "Il QR code del tuo host dice a Vyalo dove alloggi: le indicazioni partono dalla tua porta e il tuo host è a un messaggio di distanza.",
+        },
+        {
+          icon: "store",
+          title: "Al bancone dei partner",
+          body: "Ristoranti, negozi e lidi hanno un punto Vyalo al bancone. Lo inquadri mentre aspetti e prenoti il tavolo di stasera o la barca di domani.",
         },
       ],
     },
@@ -354,6 +402,8 @@ export const HOME: Record<Lang, HomeCopy> = {
       points: [
         "Le richieste arrivano su WhatsApp in italiano, con data, ora, numero di persone e nome. Confermi con una sola risposta.",
         "Vyalo collabora con un gruppo ristretto e selezionato di attività locali verificate.",
+        "Un punto Vyalo al tuo bancone: un espositore con QR code alla cassa o sui tavoli. Chi entra chiede a Vyalo nella sua lingua, e il tuo staff non deve più rispondere alle stesse domande in cinque lingue.",
+        "La tua attività entra nella rete Vyalo di Cefalù, dalla stazione ai banconi dei tuoi vicini, e Vyalo può proporti a ogni visitatore che cerca ciò che offri.",
         "I visitatori arrivano informati: orari, caparre e come raggiungerti vengono spiegati prima.",
         "Le condizioni si concordano direttamente con ogni partner.",
       ],
@@ -477,6 +527,7 @@ export type HomeCopy = {
   nav: Record<"how" | "ask" | "hosts" | "partners" | "about" | "cta" | "menu" | "close" | "skip" | "langLabel", string>;
   hero: { badge: string; title: string; lead: string; primary: string; secondary: string; notes: string[] };
   how: { eyebrow: string; title: string; steps: { title: string; body: string }[] };
+  points: { eyebrow: string; title: string; lead: string; stand: Record<"scan" | "chat" | "book" | "caption", string>; items: Item[] };
   ask: { eyebrow: string; title: string; items: Item[] };
   demo: { eyebrow: string; title: string; body: string };
   trust: { eyebrow: string; title: string; items: Item[] };
